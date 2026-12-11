@@ -1,0 +1,9 @@
+streamlit
+pymupdf
+python-dotenv
+pytesseract
+Pillow
+scikit-learn
+google-genai
+pydantic
+fastembed
